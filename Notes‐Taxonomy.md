@@ -12,3 +12,4 @@
 * **Completion** – Finalizing transaction‑specific deliverables, confirmations, or result packaging.
 * **Finalization** – Cleaning up transaction‑level resources and restoring the bot’s working state for the next transaction item.
 
+Alternatively: Initializing, Ingesting, Validating, Transforming, Deciding, Automating, Completing, Finalizing
