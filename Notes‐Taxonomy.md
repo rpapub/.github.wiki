@@ -1,5 +1,5 @@
 
-
+## Blocks in Process.xaml
 
 * A **Block** is a logical grouping of actions and decisions that operate on the process state toward a specific intermediate goal.
 
@@ -13,3 +13,9 @@
 * **Finalization** – Cleaning up transaction‑level resources and restoring the bot’s working state for the next transaction item.
 
 Alternatively: Initializing, Ingesting, Validating, Transforming, Deciding, Automating, Completing, Finalizing
+
+## Contexts
+
+- **Platform layer / QueueItem** – contains the minimal metadata and identifiers required by UiPath Orchestrator to manage and track the transaction.
+- **ProcessState** – represents the evolving runtime state of the current transaction, including progress, flags, and references to intermediate or final artifacts.
+- **Transport objects** – domain-specific data structures that encapsulate detailed information relevant to specific stages of processing (e.g., email metadata, parsed document data), often with richer context than the platform layer requires.
